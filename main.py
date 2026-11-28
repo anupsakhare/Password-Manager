@@ -73,7 +73,7 @@ username_label = Label(text="Email/Username:")
 username_label.grid(column=0, row=2)
 
 username_text = Entry(width=35)
-username_text.insert(0,"anup.sakhare@gmail.com")
+username_text.insert(0,"")
 username_text.grid(column=1, row=2, columnspan=2)
 
 
